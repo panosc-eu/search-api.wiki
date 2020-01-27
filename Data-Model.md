@@ -38,6 +38,7 @@ The Technique model has two mandatory fields
 The parameter model is intended for scientific measurements. It has two mandatory fields
 * name (string, e.g. sample_pressure)
 * value (number e.g 22)
+
 and one mandatory where applicable field
 * units (string e.g. bar)
 
