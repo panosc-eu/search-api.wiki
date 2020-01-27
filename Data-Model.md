@@ -14,7 +14,7 @@ The data model consists of ten models
 https://confluence.panosc.eu/display/wp3/Data+Model
 
 ## Dataset
-The **Dataset** consists of 4 mandatory fields
+The `Dataset` consists of 4 mandatory fields
 * Persistent Identifier or PID (string)
 * Title (string)
 * creation date (date)
@@ -23,10 +23,10 @@ The **Dataset** consists of 4 mandatory fields
 and an optional
 * size (measurement with units(bytes))
 
-The dataset can have one **Instrument** only and several **Techniques**, **Parameters**, **Files** and **Samples**
+The `Dataset` can have one `Instrument` only and several `Techniques`, `Parameters`, `Files` and `Samples`
 
 ## Document
-The `Document` model represents a scientific proposal or publication. It can include `Datasets`, **Parameters and **Members**.
+The `Document` model represents a scientific proposal or publication. It can include `Datasets`, `Parameters` and `Members`.
 It has three mandatory fields
 * PID
 * Type
@@ -42,17 +42,17 @@ and seven optional fields
 
 
 
-The **Instrument** model has three mandatory fields, 
+The `Instrument` model has three mandatory fields, 
 * ID (string, e.g. a DOI)
 * Name (String, e.g. Loki)
 * Facility (string e.g. ESS)
 
 
-The **Technique** model has two mandatory fields
+The `Technique` model has two mandatory fields
 * PID (string)
 * name (string) 
 
-The **Parameter** model is intended for scientific measurements. It has two mandatory fields
+The `Parameter` model is intended for scientific measurements. It has two mandatory fields
 * name (string, e.g. sample_pressure)
 * value (number e.g 22)
 
