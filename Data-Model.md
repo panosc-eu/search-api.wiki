@@ -1,5 +1,5 @@
 The data model consists of ten models
-* Dataset - information about an experimental run, including optional File, Sample, Instrument and Technique
+* `Dataset` - information about an experimental run, including optional File, Sample, Instrument and Technique
 * Document - proposal which includes the dataset or published paper which references the dataset
 * File - name of file and optionally location
 * Instrument - beam line where experiment took place
