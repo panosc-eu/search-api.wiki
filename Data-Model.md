@@ -14,7 +14,7 @@ The data model consists of ten models
 https://confluence.panosc.eu/display/wp3/Data+Model
 
 
-The Dataset consists of 4 mandatory fields
+The **Dataset** consists of 4 mandatory fields
 * Persistent Identifier or PID (string)
 * Title (string)
 * creation date (date)
@@ -23,9 +23,9 @@ The Dataset consists of 4 mandatory fields
 and an optional
 * size (measurement with units(bytes))
 
-The dataset can have one Instrument only and several Techniques, Parameters, Files and Samples
+The dataset can have one **Instrument** only and several **Techniques**, **Parameters**, **Files** and **Samples**
 
-The Instrument model has three mandatory fields, 
+The **Instrument** model has three mandatory fields, 
 * ID (string, e.g. a DOI)
 * Name (String, e.g. Loki)
 * Facility (string e.g. ESS)
