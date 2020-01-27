@@ -1,14 +1,14 @@
 The data model consists of ten models
 * Dataset - information about an experimental run, including optional File, Sample, Instrument and Technique
-* Instrument - beam line where experiment took place
 * Document - proposal which includes the dataset or published paper which references the dataset
-* Member - proposal team member or paper co-author
-* Role - operator, author
-* Person - human who carried out experiment
-* Technique - common name of scientific method used
-* Parameter - scalar measurement with value and units
 * File - name of file and optionally location
+* Instrument - beam line where experiment took place
+* Member - proposal team member or paper co-author
+* Parameter - scalar measurement with value and units
+* Person - human who carried out experiment
+* Role - operator, author
 * Sample - extract of material used in the experiment
+* Technique - common name of scientific method used
 
 
 https://confluence.panosc.eu/display/wp3/Data+Model
@@ -25,17 +25,33 @@ and an optional
 
 The dataset can have one **Instrument** only and several **Techniques**, **Parameters**, **Files** and **Samples**
 
+The **Document** model represents a scientific proposal or publication. It can include **Datasets**, **Parameters and **Members**.
+It has three mandatory fields
+* PID
+* Type
+* title
+and seven optional fields
+* internal (Boolean)
+* summary (String)
+* DOI (string)
+* Start date (date)
+* end date (date)
+* release date (date)
+* license (string, e.g. CC-BY-4.0)
+
+
+
 The **Instrument** model has three mandatory fields, 
 * ID (string, e.g. a DOI)
 * Name (String, e.g. Loki)
 * Facility (string e.g. ESS)
 
 
-The Technique model has two mandatory fields
+The **Technique** model has two mandatory fields
 * PID (string)
 * name (string) 
 
-The parameter model is intended for scientific measurements. It has two mandatory fields
+The **Parameter** model is intended for scientific measurements. It has two mandatory fields
 * name (string, e.g. sample_pressure)
 * value (number e.g 22)
 
