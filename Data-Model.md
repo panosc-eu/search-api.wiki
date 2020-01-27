@@ -19,12 +19,26 @@ The Dataset consists of 4 mandatory fields
 * Title (string)
 * creation date (date)
 * isPublic (boolean)
+
 and an optional
-* size
+* size (measurement with units(bytes))
 
 The dataset can have one Instrument only and several Techniques, Parameters, Files and Samples
 
 The Instrument model has three mandatory fields, 
-* ID, Name and Facility
+* ID (string, e.g. a DOI)
+* Name (String, e.g. Loki)
+* Facility (string e.g. ESS)
+
+
+The Technique model has two mandatory fields
+* PID (string)
+* name (string) 
+
+The parameter model is intended for scientific measurements. It has two mandatory fields
+* name (string, e.g. sample_pressure)
+* value (number e.g 22)
+and one mandatory where applicable field
+* units (string e.g. bar)
 
 In general the API is readonly with no DELETE, POST/PUT or PATCH requests.
