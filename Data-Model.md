@@ -1,14 +1,14 @@
 The data model consists of ten models
 * `Dataset` - information about an experimental run, including optional File, Sample, Instrument and Technique
-* Document - proposal which includes the dataset or published paper which references the dataset
-* File - name of file and optionally location
-* Instrument - beam line where experiment took place
-* Member - proposal team member or paper co-author
-* Parameter - scalar measurement with value and units
-* Person - human who carried out experiment
-* Role - operator, author
-* Sample - extract of material used in the experiment
-* Technique - common name of scientific method used
+* `Document` - proposal which includes the dataset or published paper which references the dataset
+* `File` - name of file and optionally location
+* `Instrument` - beam line where experiment took place
+* `Member` - proposal team member or paper co-author
+* `Parameter` - scalar measurement with value and units
+* `Person` - human who carried out experiment
+* `Role` - operator, author
+* `Sample` - extract of material used in the experiment
+* `Technique` - common name of scientific method used
 
 
 https://confluence.panosc.eu/display/wp3/Data+Model
@@ -25,7 +25,7 @@ and an optional
 
 The dataset can have one **Instrument** only and several **Techniques**, **Parameters**, **Files** and **Samples**
 
-The **Document** model represents a scientific proposal or publication. It can include **Datasets**, **Parameters and **Members**.
+The `Document` model represents a scientific proposal or publication. It can include `Datasets`, **Parameters and **Members**.
 It has three mandatory fields
 * PID
 * Type
