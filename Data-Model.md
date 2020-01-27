@@ -13,7 +13,7 @@ The data model consists of ten models
 
 https://confluence.panosc.eu/display/wp3/Data+Model
 
-
+## Dataset
 The **Dataset** consists of 4 mandatory fields
 * Persistent Identifier or PID (string)
 * Title (string)
@@ -25,6 +25,7 @@ and an optional
 
 The dataset can have one **Instrument** only and several **Techniques**, **Parameters**, **Files** and **Samples**
 
+## Document
 The `Document` model represents a scientific proposal or publication. It can include `Datasets`, **Parameters and **Members**.
 It has three mandatory fields
 * PID
