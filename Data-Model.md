@@ -1,4 +1,15 @@
-The data model consists of Datasets, Samples, Instruments and Documents.
+The data model consists of ten models
+* Dataset
+* Instrument 
+* Document
+* Member
+* Role
+* Person
+* Technique
+* Parameter
+* File 
+* Sample
+
 
 https://confluence.panosc.eu/display/wp3/Data+Model
 
