@@ -1,4 +1,5 @@
 The data model consists of ten models
+* `Affiliation` - information about which facility a member is located at
 * `Dataset` - information about an experimental run, including optional File, Sample, Instrument and Technique
 * `Document` - proposal which includes the dataset or published paper which references the dataset
 * `File` - name of file and optionally location
@@ -12,15 +13,23 @@ The data model consists of ten models
 
 
 https://confluence.panosc.eu/display/wp3/Data+Model
+## Affiliation
+
+The `Affiliation` model has five optional fields
+* Id (string)
+* Name (string)
+* Address (string)
+* City (string)
+* Country (string)
 
 ## Dataset
-The `Dataset` consists of 4 mandatory fields
+The `Dataset` model consists of 4 mandatory fields
 * Persistent Identifier or PID (string)
 * Title (string)
 * creation date (date)
 * isPublic (boolean)
 
-and an optional
+and an optional field
 * size (measurement with units(bytes))
 
 The `Dataset` can have one `Instrument` only and several `Techniques`, `Parameters`, `Files` and `Samples`
@@ -31,6 +40,7 @@ It has three mandatory fields
 * PID
 * Type
 * title
+
 and seven optional fields
 * internal (Boolean)
 * summary (String)
