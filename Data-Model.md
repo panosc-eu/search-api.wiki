@@ -40,7 +40,17 @@ and seven optional fields
 * release date (date)
 * license (string, e.g. CC-BY-4.0)
 
+## File
 
+The `File` model has two mandatory fields,
+* Id
+* name
+
+and two optional
+* path 
+* size
+
+## Instrument
 
 The `Instrument` model has three mandatory fields, 
 * ID (string, e.g. a DOI)
