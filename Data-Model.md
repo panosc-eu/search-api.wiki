@@ -57,10 +57,9 @@ The `Instrument` model has three mandatory fields,
 * Name (String, e.g. Loki)
 * Facility (string e.g. ESS)
 
+## Member
 
-The `Technique` model has two mandatory fields
-* PID (string)
-* name (string) 
+## Parameter
 
 The `Parameter` model is intended for scientific measurements. It has two mandatory fields
 * name (string, e.g. sample_pressure)
@@ -68,5 +67,16 @@ The `Parameter` model is intended for scientific measurements. It has two mandat
 
 and one mandatory where applicable field
 * units (string e.g. bar)
+
+## Person
+
+## Role
+
+
+## Technique
+The `Technique` model has two mandatory fields
+* PID (string)
+* name (string) 
+
 
 In general the API is readonly with no DELETE, POST/PUT or PATCH requests.
